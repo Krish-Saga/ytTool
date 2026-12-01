@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Youtube Capture",
+    "version": "1.0beta",
+    "description": "A toolbox to let you download your videos from youtube thumbnail or audio only in high quality ",
+    "permissions": ["activeTab", "storage"],
+    "host_permission": ["https://www.youtube.com/*"],
+    "background": {
+        "scripts": ["background.js"]
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Youtube ToolBox"
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://www.youtube.com/*"],
+            "js": ["content.js"]
+        }
+    ]
+}
